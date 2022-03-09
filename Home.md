@@ -1,0 +1,1 @@
+Welcome! This wiki is designed to track my individual work and progress for the 2023 Data Structures 1 class at DNHS. 
