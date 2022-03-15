@@ -21,4 +21,4 @@
 
 ### Actions
 * Crowdsourcing at DN CS classes:
-* School crowdsourcing: 
+* School crowdsourcing: our (prospective) project involves streamlining the Del Norte attendance process, so gathering information about students' attendance trends and potential errors could help us design failsafes in the code.
