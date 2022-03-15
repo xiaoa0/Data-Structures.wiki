@@ -1,4 +1,4 @@
-## [Repl here](https://replit.com/@axiao05/hangman-create-task)
+## [Runtime](https://replit.com/@axiao05/hangman-create-task)
 
 ### Requirements:
 * Take input from user, device, online data stream, or file
