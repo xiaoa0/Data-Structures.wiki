@@ -1,1 +1,1 @@
-bleh
+[Lookie here](https://github.com/nighthawkcoders/nighthawk_csp/wiki/Tri-3---TT0---Python-Menu,-Replit,-Github)
