@@ -16,9 +16,9 @@
 
 ## 1.1
 * Crowdsourcing is very important for projects (reduces bias and shares information from different people, allows for distributed computing)
-* Ex: Wikipedia, APIs
+* Ex: Wikipedia, APIs, Github
 * Ex: COVID vaccines. Lots of clinical trials had to include people with diverse traits (race, gender, age, etc.) 
 
 ### Actions
-* Crowdsourcing at DN CS classes:
-* School crowdsourcing: our (prospective) project involves streamlining the Del Norte attendance process, so gathering information about students' attendance trends and potential errors could help us design failsafes in the code.
+* Crowdsourcing at DN CS classes: Github repo featuring key concept executions from every team since sometimes it's hard to make the connection between example code snippets and project implementation. Seeing different syntaxes and variations could help with this
+* School crowdsourcing: Don't see how to include non-CS students in redesigning attendance website beyond asking for feedback.
