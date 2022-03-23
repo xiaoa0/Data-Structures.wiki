@@ -1,22 +1,28 @@
 # Related to CB topics 5.5 and 5.6 (Legal and Ethical Concerns, Safe Computing)
 
 ## Legal and Ethical Concerns
-* Free Software Licensing
-* Ex: Qualcomm designs chips and software, which all have licenses
-* SD branch had (at last estimate) 23 people looking over software every week
-* Patent says certain technology/design is yours
-* Types of licenses: Creative Commons, Open Source
-* Lots of software/code is free to use, with/without credit
+* General Public Licensing (GPL): free software licensing, work and derivative work is free
+* Contrast with Qualcomm, which makes money off of closed-source code
+* Company had (at last estimate) 23 lawyers analyzing code each week
+* Copying code is okay sometimes, but the type of license the original code has matters
+* Creative Commons: adds work to public domain
+* MIT License: Can use code freely, make + sell closed source version
+* GPL: People can do anything except make closed source version
+* Qualcomm delivers code in parts (closed source), customer needs to piece it back together
+* Pirating is illegal
+* Difference between using Open Source code for education and using it as base for profitable software
 
 ### Actions
+* 
 
 ## Safe Computing
 * Need to find balance between sharing information on social media and protecting privacy
+* Sometimes you want to share information (like on Linkedin) but also avoid sharing too much on Facebook as it can be found through Linkedin info
 * Avoid sharing PII: SSN, phone number, bank account, etc.
 * Beware of phishing scams (unoffical emails with strange addresses that ask for login details/PII) and malware
 * Use 2FA or MFA when possible
 * Biometrics (fingerprint/face/eye scan) are used for security
-* 
+* Internet can be used for malicious purposes (stalking, ransomware, viruses)
 
 ### Actions
 * Names, email, school, and faces are on (previous) PBL projects
@@ -24,5 +30,5 @@
 * Good password: combination of letters, numbers, and symbols. Either memorize a random string or come up with something that has meaning to you so you don't forget. 
 Bad password: password123! or any variation thereof. 
 * Symmetric encryption uses the same key to encrypt and decrypt, which is why the key needs to be secret. Asymmetric encryption uses two different keys to encrypt and decrypt, which is why there are public and private keys.
-* AWS uses a public key to deploy
+* AWS uses a public key for deployment.
 * A phishing attempt asking me to log into my Google account to confirm my sessions on different devices. Another method I've seen is a notification saying that you've won a prize and need to enter your information _right now_ to claim it.
