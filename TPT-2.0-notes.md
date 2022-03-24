@@ -13,7 +13,10 @@
 * Difference between using Open Source code for education and using it as base for profitable software
 
 ### Actions
-* 
+* MIT license: only requires preservation of copyright and license notices. Modified works can be distributed under different terms (such as w/o attribution)
+* Apache 2.0: Requires preservation of copyright and license notices. Like MIT license, but contributors also give permission for patent rights.
+* GNU General Public License v3: Requires copyright and license notices. Like Apache 2.0, but focuses on making full source code of derivation and larger works available.
+* I chose the MIT license for my personal project because in the future I want anyone who wants to use my code as a base to be able to, with proper credit and preservation of copyright. 
 
 ## Safe Computing
 * Need to find balance between sharing information on social media and protecting privacy
