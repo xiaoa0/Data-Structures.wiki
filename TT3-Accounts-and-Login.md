@@ -6,4 +6,5 @@
 - Database example: 
 - Werkzeug is built into Flask, used to hash passwords if they are to be displayed in database 
 - Model: Signup form creates entry, login is query to check database
-- Control: Use driver function instead of calling function directly, 
+- Control: Use driver function instead of calling function directly, display user's account details on profile and deliver error messages
+- View: Sign up/Sign in forms and protected pages
