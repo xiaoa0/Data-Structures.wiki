@@ -1,0 +1,5 @@
+- Flask_Login is Python system, can protect certain routes w/login
+- "app = flask(__name__)" is requirement
+- app and login_manager are both objects
+- Relating login_manager to app
+- 
