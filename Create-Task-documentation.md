@@ -1,6 +1,6 @@
 # Notice
 This project is by Allie Xiao (me) for the Create Performance Task portion of the 2022 AP Computer Science Principles exam. The code portion is also documented on [Replit](https://replit.com/@axiao05/hangman#main.py).
-This webpage, along with the [corresponding repository's Github Pages environment](https://xiaoa0.github.io/Data-Structures/pages/create-task), documents my updated code, video, and written responses that I will use in my portfolio submission.
+This webpage, along with the [repository's corresponding Github Pages environment](https://xiaoa0.github.io/Data-Structures/pages/create-task), documents my updated code, video, and written responses that I will use in my portfolio submission.
 [This page](https://github.com/TheRadRabbidRabbit/Team-Lovelace/wiki/Tianbin-and-Allie-Create-Task-planning) serves as an archive for the early stages of development and was created **collaboratively** with Tianbin Liu.
 
 While Tianbin may use some or all of the content contained in the last link in his submission, the work in the first two links, along with this page, was created individually by me and will only be used by me. 
