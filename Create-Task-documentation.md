@@ -8,7 +8,7 @@
 * Calls to procedure
 * Instructions for output based on input and program functionality
 
-### Idea: Hangman game. 
+### Idea: Hangman game
 * User plays by entering letters and/or guessing the word (input)
 * Word is randomly selected at start of program from list/dictionary that can be cleared/updated (custom word bank)
 * Hangman procedure uses while loop with parameters win=false, also has counter for incorrect letter guesses
@@ -20,7 +20,7 @@
 * Short-answer questions, where you explain which parts of code meet requirements
 
 ***
-### Written Responses
+### Written Responses:
 [Video demo](https://youtu.be/sYCiMiPG5uo)
 [Alternate answer document](https://docs.google.com/document/d/1O2SFuxhPD1LO9QpGeQGzehhuvchrMXoD9n9z7bcuFhE/edit?usp=sharing)
 1. The purpose of this program is to simulate a game of hangman, where a word is randomly selected from a predefined list of words and the user is given several tries to guess the word by entering individual letters. The runtime video shows two games with different words, one winning game and one losing game. The inputs demonstrated are the user’s guesses. The outputs demonstrated are the user’s updated guess strings and the game result. 
