@@ -6,7 +6,7 @@ This webpage, along with the [corresponding repository's Github Pages environmen
 While Tianbin may use some or all of the content contained in the last link in his submission, the work in the first two links, along with this page, was created individually by me and will only be used by me. 
 
 Anyone other than Tianbin attempting to submit material from the third link as their own work is committing plagiarism.
-Anyone, including Tianbin, attempting to submit material from the first two links as their own is committing plagiarism.
+Anyone, _including_ Tianbin, attempting to submit material from the first two links as their own is committing plagiarism.
 
 ## [Runtime](https://replit.com/@axiao05/hangman)
 
